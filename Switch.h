@@ -29,8 +29,8 @@ public:
 
 protected:
     const byte pin;
-    const int debounceDelay, longPressDelay, doubleClickDelay;
     const bool polarity;
+    const int debounceDelay, longPressDelay, doubleClickDelay;
     bool level, _switched, _longPress, longPressLatch, _doubleClick, _tripleClick;
 };
 
